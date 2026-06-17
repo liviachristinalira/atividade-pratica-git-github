@@ -63,3 +63,13 @@ input[type="email"]:focus {
     outline: none;
 }
 /* DESENVOLVEDOR B: ADICIONE A CLASSE DE ERRO DA SENHA ABAIXO */
+input[type="senha"]:focus {
+    border-color: #0454ff;
+    outline: none;
+}
+
+/* DESENVOLVEDOR B: ADICIONE A CLASSE DE ERRO DA SENHA ABAIXO */
+.erro {
+    border: 2px solid red !important;
+    outline: none;
+}
