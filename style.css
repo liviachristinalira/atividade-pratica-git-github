@@ -30,7 +30,7 @@ label {
 input {
     width: 100%;
     padding: 8px;
-    border: 1px solid #ccc;
+    border: 1px solid #daddd5;
     border-radius: 4px;
     box-sizing: border-box;
 }
@@ -58,6 +58,8 @@ button:hover {
 }
 
 /* DESENVOLVEDOR A: ADICIONE O ESTILO DE FOCO DO EMAIL ABAIXO */
-
-
+input[type="email"]:focus {
+    border-color: #04ff96;
+    outline: none;
+}
 /* DESENVOLVEDOR B: ADICIONE A CLASSE DE ERRO DA SENHA ABAIXO */
